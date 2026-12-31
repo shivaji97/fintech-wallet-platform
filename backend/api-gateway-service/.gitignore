@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local application configuration
+**/application-local.properties
+**/application-prod.properties
+
+# Environment-specific files
+*.local
+*.secret
